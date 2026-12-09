@@ -1,0 +1,106 @@
+.footnote-checker-modal .footnote-checker-summary {
+	margin-bottom: var(--size-4-3);
+}
+
+.footnote-checker-group h3 {
+	margin-top: var(--size-4-4);
+}
+
+.footnote-checker-row {
+	padding: var(--size-4-3) 0;
+	border-top: 1px solid var(--background-modifier-border);
+}
+
+.footnote-checker-row-head {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--size-4-1) var(--size-4-3);
+	align-items: baseline;
+}
+
+.footnote-checker-label {
+	font-weight: var(--font-semibold);
+	word-break: break-all;
+}
+
+.footnote-checker-muted,
+.footnote-checker-note {
+	color: var(--text-muted);
+	font-size: var(--font-ui-small);
+	word-break: break-word;
+}
+
+.footnote-checker-context {
+	white-space: pre-wrap;
+	margin-top: var(--size-4-1);
+	padding: var(--size-4-1) var(--size-4-2);
+	border-left: 2px solid var(--background-modifier-border);
+	color: var(--text-muted);
+	word-break: break-word;
+}
+
+.footnote-checker-context .footnote-checker-marker {
+	color: var(--text-accent);
+	font-weight: var(--font-semibold);
+}
+
+.footnote-checker-defs {
+	display: flex;
+	flex-direction: column;
+	gap: var(--size-4-1);
+}
+
+.footnote-checker-editor {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--size-4-2);
+	align-items: center;
+	margin-top: var(--size-4-2);
+}
+
+.footnote-checker-input {
+	flex: 1 1 16em;
+	min-width: 0;
+}
+
+
+.footnote-checker-note {
+	margin-top: var(--size-4-1);
+}
+
+.footnote-checker-note:empty {
+	display: none;
+}
+
+.footnote-checker-done .footnote-checker-context,
+.footnote-checker-done .footnote-checker-defs {
+	opacity: 0.5;
+}
+
+.footnote-checker-more {
+	margin-top: var(--size-4-3);
+}
+
+.footnote-checker-status-bar {
+	cursor: pointer;
+}
+
+.footnote-checker-controls {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: var(--size-4-2);
+	margin-top: var(--size-4-2);
+}
+
+.footnote-checker-controls .footnote-checker-editor {
+	align-self: stretch;
+	margin-top: 0;
+}
+
+.footnote-checker-alternative {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--size-4-1) var(--size-4-2);
+	align-items: baseline;
+}

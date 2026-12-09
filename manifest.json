@@ -1,0 +1,11 @@
+{
+	"id": "footnote-checker",
+	"name": "Footnote Checker",
+	"version": "1.0.0",
+	"minAppVersion": "1.5.7",
+	"description": "Find footnote markers with no footnote, footnotes nothing points to, labels used twice and empty footnotes across your vault, and fix them in place.",
+	"author": "Brian Zucker",
+	"authorUrl": "https://github.com/bzucker4",
+	"fundingUrl": "https://github.com/sponsors/bzucker4",
+	"isDesktopOnly": false
+}
